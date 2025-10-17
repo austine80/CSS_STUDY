@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar {
+            background-color: black;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            height: 90px;
+            z-index: 1030;
+        }
+
+        .navbar h1 {
+            color: wheat;
+            text-align: center;
+        }
+
+        .sidebar {
+            background-color: gray;
+            top: 90px;
+            height: 500px;
+            position: absolute;
+            width: 30%;
+        }
+
+        .sidebar h1 {
+            color: black;
+
+        }
+
+        .main {
+            background-color: rgb(218, 206, 206);
+            position: relative;
+            left: 35%;
+            width: 70%;
+            top: 90px;
+            height: 500px;
+        }
+
+        .main .sticky {
+            background-color: yellow;
+            position: sticky;
+            top: 100px;
+            border-style: groove;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <h1>My fixed Header</h1>
+    </div>
+    <div class="sidebar">
+        <h1>Sidebar</h1>
+    </div>
+
+    <div class="main">
+        <div class="sticky">
+        <h3>Sticky TOC</h3>
+        </div>
+        <h1>Main Content</h1>
+        <p>Write lots of content here...</p>
+
+    </div>
+</body>
+
+</html>
